@@ -3,14 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Jaba Acharjee — Software Engineering Student. Portfolio showcasing web, mobile, and software engineering projects.">
+    <title>Jaba Acharjee | Software Engineering Student</title>
 
-    <title>Jaba | Software Engineering Student</title>
-
-    <!-- Bootstrap -->
-    <link
-        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
-        rel="stylesheet"
-    >
+    <!-- Local Bootstrap 5 -->
+    <link rel="stylesheet" href="bootstrap-5.3.8-dist/css/bootstrap.min.css">
 
     <!-- Bootstrap Icons -->
     <link
@@ -21,1252 +18,597 @@
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
     <link
-        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
         rel="stylesheet"
     >
 
     <!-- Custom CSS -->
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-<!-- =========================================================
-     LOADING SCREEN
-========================================================= -->
-
-<div id="loader">
-
-    <div class="loader-content">
-
-        <div class="wings-loader">
-            <span>◀</span>
-            <span>▶</span>
-        </div>
-
-        <h2>SCOUTING THE DEVELOPER</h2>
-
-        <div class="loader-line">
-            <div></div>
-        </div>
-
-        <p>PREPARING THE EXPEDITION...</p>
-
-    </div>
-
-</div>
-
-
-<!-- =========================================================
-     NAVBAR
-========================================================= -->
-
-<nav class="navbar navbar-expand-lg fixed-top aot-navbar">
-
-    <div class="container">
-
-        <a class="navbar-brand aot-logo" href="#home">
-
-            <span class="wing">◀</span>
-
-            JABA
-
-            <span class="wing">▶</span>
-
-        </a>
-
-
-        <button
-            class="navbar-toggler"
-            type="button"
-            data-bs-toggle="collapse"
-            data-bs-target="#navMenu"
-        >
-
-            <span class="navbar-toggler-icon"></span>
-
-        </button>
-
-
-        <div class="collapse navbar-collapse" id="navMenu">
-
-            <ul class="navbar-nav ms-auto">
-
-                <li class="nav-item">
-                    <a class="nav-link" href="#home">
-                        HOME
-                    </a>
-                </li>
-
-                <li class="nav-item">
-                    <a class="nav-link" href="#about">
-                        ABOUT
-                    </a>
-                </li>
-
-                <li class="nav-item">
-                    <a class="nav-link" href="#skills">
-                        ARSENAL
-                    </a>
-                </li>
-
-                <li class="nav-item">
-                    <a class="nav-link" href="#projects">
-                        MISSIONS
-                    </a>
-                </li>
-
-                <li class="nav-item">
-                    <a class="nav-link" href="#contact">
-                        CONTACT
-                    </a>
-                </li>
-
-            </ul>
-
-        </div>
-
-    </div>
-
-</nav>
-
-
-<!-- =========================================================
-     HERO
-========================================================= -->
-
-<section id="home" class="hero-section">
-
-    <div class="hero-overlay"></div>
-
-    <div class="vertical-line left-line"></div>
-    <div class="vertical-line right-line"></div>
-
-
-    <div class="container hero-content">
-
-        <div class="hero-badge">
-
-            <span></span>
-
-            SCOUT REGIMENT — SOFTWARE DIVISION
-
-        </div>
-
-
-        <h5 class="hero-small-title">
-            THE WORLD OUTSIDE THE WALLS NEEDS BUILDERS
-        </h5>
-
-
-        <h1 class="hero-title">
-
-            JABA
-
-            <span>ACHARJEE</span>
-
-        </h1>
-
-
-        <div class="hero-divider">
-
-            <span></span>
-            <i class="bi bi-shield-shaded"></i>
-            <span></span>
-
-        </div>
-
-
-        <h2 class="hero-role">
-            SOFTWARE ENGINEERING STUDENT
-        </h2>
-
-
-        <p class="hero-description">
-
-            I build software, solve problems, and turn ideas
-            into practical digital experiences.
-
-        </p>
-
-
-        <div class="hero-buttons">
-
-            <a href="#projects" class="aot-btn primary-btn">
-
-                <span>EXPLORE MISSIONS</span>
-
-                <i class="bi bi-arrow-right"></i>
-
+    <!-- =========================================================
+         NAVBAR
+    ========================================================= -->
+    <nav class="navbar navbar-expand-lg fixed-top site-navbar" aria-label="Main navigation">
+        <div class="container">
+            <a class="navbar-brand brand-mark" href="#home">
+                <span class="brand-dot" aria-hidden="true"></span>
+                <span>Jaba Acharjee</span>
             </a>
 
+            <button
+                class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navMenu"
+                aria-controls="navMenu"
+                aria-expanded="false"
+                aria-label="Toggle navigation"
+            >
+                <span class="navbar-toggler-icon"></span>
+            </button>
 
-            <a href="#contact" class="aot-btn secondary-btn">
-
-                <span>CONTACT ME</span>
-
-                <i class="bi bi-send"></i>
-
-            </a>
-
-        </div>
-
-
-        <div class="scroll-indicator">
-
-            <span>SCROLL TO EXPLORE</span>
-
-            <div class="scroll-line"></div>
-
-        </div>
-
-    </div>
-
-</section>
-
-
-<!-- =========================================================
-     ABOUT
-========================================================= -->
-
-<section id="about" class="about-section">
-
-    <div class="section-grid"></div>
-
-    <div class="container">
-
-        <div class="section-heading">
-
-            <span class="section-number">
-                01
-            </span>
-
-            <div>
-
-                <span class="section-label">
-                    PERSONNEL FILE
-                </span>
-
-                <h2>
-                    ABOUT <span>THE SOLDIER</span>
-                </h2>
-
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#skills">Skills</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#projects">Projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                    <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+                        <a class="btn nav-cta" href="mailto:jabaacharjee038@gmail.com">
+                            Hire / Intern
+                        </a>
+                    </li>
+                </ul>
             </div>
-
         </div>
+    </nav>
 
+    <main>
+        <!-- =========================================================
+             HERO
+        ========================================================= -->
+        <section id="home" class="hero-section">
+            <div class="container">
+                <div class="row align-items-center g-5">
+                    <div class="col-lg-7">
+                        <div class="availability-pill">
+                            <span class="status-pulse" aria-hidden="true"></span>
+                            Available for Software Engineering Internships
+                        </div>
 
-        <div class="row align-items-center g-5 about-content">
+                        <h1 class="hero-title">
+                            Hi, I'm <span>Jaba Acharjee</span>.
+                        </h1>
 
-            <!-- PROFILE -->
+                        <p class="hero-subtitle">
+                            Software Engineering Student
+                        </p>
 
-            <div class="col-lg-5">
+                        <p class="hero-description">
+                            I build practical software, solve real-world problems, and turn ideas
+                            into clean, functional web and mobile applications.
+                        </p>
 
-                <div class="profile-frame">
+                        <div class="hero-actions">
+                            <a href="#projects" class="btn btn-primary-clean">
+                                <span>View Projects</span>
+                                <i class="bi bi-arrow-right" aria-hidden="true"></i>
+                            </a>
+                            <a href="#contact" class="btn btn-secondary-clean">
+                                <span>Get in Touch</span>
+                            </a>
+                        </div>
 
-                    <div class="frame-corner top-left"></div>
-                    <div class="frame-corner top-right"></div>
-                    <div class="frame-corner bottom-left"></div>
-                    <div class="frame-corner bottom-right"></div>
-
-                    <img
-                        src="image.jpg"
-                        alt="Jaba"
-                        class="profile-img"
-                    >
-
-                    <div class="profile-tag">
-
-                        <span>SE</span>
-
-                        SOFTWARE ENGINEERING
-
+                        <div class="hero-socials" aria-label="Social links">
+                            <a href="https://github.com/jaba967" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                                <i class="bi bi-github" aria-hidden="true"></i>
+                                <span>GitHub</span>
+                            </a>
+                            <a href="mailto:jabaacharjee038@gmail.com" aria-label="Email">
+                                <i class="bi bi-envelope" aria-hidden="true"></i>
+                                <span>jabaacharjee038@gmail.com</span>
+                            </a>
+                        </div>
                     </div>
 
+                    <div class="col-lg-5">
+                        <div class="hero-profile-card">
+                            <div class="profile-photo-wrap">
+                                <img
+                                    src="image.jpg"
+                                    alt="Portrait of Jaba Acharjee"
+                                    class="profile-photo"
+                                >
+                            </div>
+                            <div class="profile-card-meta">
+                                <div>
+                                    <span class="meta-kicker">Focus Areas</span>
+                                    <p class="meta-value">Web, Mobile &amp; Problem Solving</p>
+                                </div>
+                                <span class="meta-badge">SE Student</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             ABOUT
+        ========================================================= -->
+        <section id="about" class="section-block section-alt">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-eyebrow">About</span>
+                    <h2 class="section-title">Driven by curiosity, clean code, and continuous learning.</h2>
                 </div>
 
-            </div>
-
-
-            <!-- ABOUT TEXT -->
-
-            <div class="col-lg-7">
-
-                <div class="about-text">
-
-                    <div class="quote-mark">
-                        "
+                <div class="row g-4 align-items-stretch">
+                    <div class="col-lg-7">
+                        <div class="surface-card h-100">
+                            <h3 class="card-heading">Background &amp; Mindset</h3>
+                            <p class="body-copy">
+                                I am a Software Engineering student passionate about software development,
+                                problem solving, and creating practical solutions through technology.
+                            </p>
+                            <p class="body-copy mb-0">
+                                I enjoy working with modern technologies, building end-to-end projects,
+                                learning new engineering concepts, and turning ideas into reliable,
+                                user-friendly applications. I am actively seeking an internship where I can
+                                contribute to a team, learn from experienced engineers, and grow my craft.
+                            </p>
+                        </div>
                     </div>
 
-                    <h3>
-                        A developer in training,
-                        <span>ready for the next mission.</span>
-                    </h3>
+                    <div class="col-lg-5">
+                        <div class="surface-card h-100 d-flex flex-column justify-content-between">
+                            <div>
+                                <h3 class="card-heading">Quick Profile</h3>
+                                <dl class="profile-facts">
+                                    <div class="fact-row">
+                                        <dt>Role</dt>
+                                        <dd>Software Engineering Student</dd>
+                                    </div>
+                                    <div class="fact-row">
+                                        <dt>Specialization</dt>
+                                        <dd>Software &amp; Web Development</dd>
+                                    </div>
+                                    <div class="fact-row">
+                                        <dt>Current Goal</dt>
+                                        <dd>Software Engineering Internship</dd>
+                                    </div>
+                                    <div class="fact-row">
+                                        <dt>Status</dt>
+                                        <dd class="status-text">
+                                            <span class="status-pulse" aria-hidden="true"></span>
+                                            Available for Opportunities
+                                        </dd>
+                                    </div>
+                                </dl>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-
-                    <p>
-
-                        I am a Software Engineering student passionate
-                        about software development, problem solving and
-                        creating practical solutions through technology.
-
+        <!-- =========================================================
+             SKILLS
+        ========================================================= -->
+        <section id="skills" class="section-block">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-eyebrow">Skills &amp; Competencies</span>
+                    <h2 class="section-title">Technologies and foundations I work with.</h2>
+                    <p class="section-lead">
+                        A balanced toolkit across web development, core programming languages, and UI design.
                     </p>
+                </div>
 
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="surface-card skill-card reveal">
+                            <div class="skill-icon-box">
+                                <i class="bi bi-code-slash" aria-hidden="true"></i>
+                            </div>
+                            <h3 class="skill-title">Frontend Development</h3>
+                            <p class="skill-desc">
+                                Building responsive, accessible interfaces with clean semantic markup and modern layouts.
+                            </p>
+                            <div class="tag-list">
+                                <span class="tech-tag">HTML5</span>
+                                <span class="tech-tag">CSS3</span>
+                                <span class="tech-tag">JavaScript</span>
+                                <span class="tech-tag">Bootstrap 5</span>
+                            </div>
+                        </div>
+                    </div>
 
-                    <p>
+                    <div class="col-md-4">
+                        <div class="surface-card skill-card reveal">
+                            <div class="skill-icon-box">
+                                <i class="bi bi-cpu" aria-hidden="true"></i>
+                            </div>
+                            <h3 class="skill-title">Programming Languages</h3>
+                            <p class="skill-desc">
+                                Applying data structures, object-oriented principles, and algorithmic problem solving.
+                            </p>
+                            <div class="tag-list">
+                                <span class="tech-tag">Java</span>
+                                <span class="tech-tag">C</span>
+                                <span class="tech-tag">C++</span>
+                                <span class="tech-tag">Python</span>
+                            </div>
+                        </div>
+                    </div>
 
-                        I enjoy working with modern technologies,
-                        building projects, learning new concepts and
-                        turning ideas into functional applications.
+                    <div class="col-md-4">
+                        <div class="surface-card skill-card reveal">
+                            <div class="skill-icon-box">
+                                <i class="bi bi-layers" aria-hidden="true"></i>
+                            </div>
+                            <h3 class="skill-title">Design &amp; Desktop UI</h3>
+                            <p class="skill-desc">
+                                Designing thoughtful user flows, wireframes, and interactive desktop interfaces.
+                            </p>
+                            <div class="tag-list">
+                                <span class="tech-tag">UI/UX Design</span>
+                                <span class="tech-tag">Figma</span>
+                                <span class="tech-tag">Java Swing</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
 
+                <div class="row g-4 mt-1">
+                    <div class="col-lg-6">
+                        <div class="surface-card compact-card reveal">
+                            <h3 class="compact-heading">Core Strengths</h3>
+                            <div class="pill-grid">
+                                <span class="soft-pill"><i class="bi bi-chat-square-text" aria-hidden="true"></i> Communication</span>
+                                <span class="soft-pill"><i class="bi bi-people" aria-hidden="true"></i> Team Work</span>
+                                <span class="soft-pill"><i class="bi bi-person-check" aria-hidden="true"></i> Leadership</span>
+                                <span class="soft-pill"><i class="bi bi-lightbulb" aria-hidden="true"></i> Problem Solving</span>
+                                <span class="soft-pill"><i class="bi bi-stars" aria-hidden="true"></i> Creativity</span>
+                                <span class="soft-pill"><i class="bi bi-clock" aria-hidden="true"></i> Time Management</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6">
+                        <div class="surface-card compact-card reveal">
+                            <h3 class="compact-heading">Areas of Interest</h3>
+                            <div class="pill-grid">
+                                <span class="soft-pill"><i class="bi bi-globe" aria-hidden="true"></i> Web Development</span>
+                                <span class="soft-pill"><i class="bi bi-terminal" aria-hidden="true"></i> Programming</span>
+                                <span class="soft-pill"><i class="bi bi-bezier2" aria-hidden="true"></i> UI/UX Design</span>
+                                <span class="soft-pill"><i class="bi bi-cpu-fill" aria-hidden="true"></i> Machine Learning</span>
+                                <span class="soft-pill"><i class="bi bi-puzzle" aria-hidden="true"></i> Problem Solving</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             PROJECTS
+        ========================================================= -->
+        <section id="projects" class="section-block section-alt">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-eyebrow">Selected Projects</span>
+                    <h2 class="section-title">Practical systems I have built.</h2>
+                    <p class="section-lead">
+                        Hands-on academic and personal projects spanning web applications, mobile backends, and logic tooling.
                     </p>
+                </div>
 
+                <div class="row g-4">
+                    <!-- PROJECT 01 -->
+                    <div class="col-lg-4">
+                        <article class="surface-card project-card reveal">
+                            <div class="project-top">
+                                <span class="project-category">Web Application</span>
+                                <span class="project-status status-done">Completed</span>
+                            </div>
 
-                    <div class="personal-data">
+                            <h3 class="project-title">Employee Management</h3>
 
-                        <div class="data-item">
+                            <p class="project-desc">
+                                A CRUD-based employee tracking and management system built to organize
+                                staff records and streamline administrative workflows.
+                            </p>
 
-                            <span class="data-label">
-                                DESIGNATION
-                            </span>
+                            <div class="project-footer">
+                                <div class="tag-list">
+                                    <span class="tech-tag">PHP</span>
+                                    <span class="tech-tag">MySQL</span>
+                                    <span class="tech-tag">HTML</span>
+                                    <span class="tech-tag">CSS</span>
+                                </div>
 
-                            <strong>
-                                SOFTWARE ENGINEERING STUDENT
-                            </strong>
+                                <a
+                                    href="https://github.com/jaba967/Employee-management-simple-CRUD-project"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="project-link"
+                                >
+                                    <span>View on GitHub</span>
+                                    <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+                                </a>
+                            </div>
+                        </article>
+                    </div>
 
+                    <!-- PROJECT 02 -->
+                    <div class="col-lg-4">
+                        <article class="surface-card project-card reveal">
+                            <div class="project-top">
+                                <span class="project-category">Mobile Application</span>
+                                <span class="project-status status-active">In Progress</span>
+                            </div>
+
+                            <h3 class="project-title">Ashwash</h3>
+
+                            <p class="project-desc">
+                                A virtual mental wellness and consultation platform designed to connect
+                                users with supportive, accessible digital healthcare experiences.
+                            </p>
+
+                            <div class="project-footer">
+                                <div class="tag-list">
+                                    <span class="tech-tag">Flutter</span>
+                                    <span class="tech-tag">Django</span>
+                                    <span class="tech-tag">REST API</span>
+                                    <span class="tech-tag">Database</span>
+                                </div>
+
+                                <a
+                                    href="https://github.com/jaba967/Ashwash"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="project-link"
+                                >
+                                    <span>View on GitHub</span>
+                                    <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+                                </a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- PROJECT 03 -->
+                    <div class="col-lg-4">
+                        <article class="surface-card project-card reveal">
+                            <div class="project-top">
+                                <span class="project-category">Software Tool</span>
+                                <span class="project-status status-done">Completed</span>
+                            </div>
+
+                            <h3 class="project-title">Automatic Logic Circuit Generator</h3>
+
+                            <p class="project-desc">
+                                A web-based tool for generating digital logic circuits with complex
+                                Boolean equation simplification capabilities.
+                            </p>
+
+                            <div class="project-footer">
+                                <div class="tag-list">
+                                    <span class="tech-tag">Web</span>
+                                    <span class="tech-tag">Logic Design</span>
+                                    <span class="tech-tag">Algorithms</span>
+                                </div>
+
+                                <a
+                                    href="https://github.com/jaba967/Automstic-Logic-Circuit-generator"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="project-link"
+                                >
+                                    <span>View on GitHub</span>
+                                    <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+                                </a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             INTERNSHIP CALLOUT & CONTACT
+        ========================================================= -->
+        <section id="contact" class="section-block">
+            <div class="container">
+                <div class="internship-banner reveal">
+                    <div class="row align-items-center g-4">
+                        <div class="col-lg-8">
+                            <span class="banner-eyebrow">Open to Opportunities</span>
+                            <h2 class="banner-title">Looking for a dedicated Software Engineering Intern?</h2>
+                            <p class="banner-copy mb-0">
+                                I am eager to join an engineering team where I can contribute to real products,
+                                write clean code, and grow rapidly through mentorship and hands-on work.
+                            </p>
                         </div>
-
-
-                        <div class="data-item">
-
-                            <span class="data-label">
-                                SPECIALIZATION
-                            </span>
-
-                            <strong>
-                                SOFTWARE DEVELOPMENT
-                            </strong>
-
+                        <div class="col-lg-4 text-lg-end">
+                            <div class="banner-actions">
+                                <a href="mailto:jabaacharjee038@gmail.com" class="btn btn-primary-clean">
+                                    <i class="bi bi-envelope" aria-hidden="true"></i>
+                                    <span>Email Me</span>
+                                </a>
+                                <button type="button" class="btn btn-secondary-clean" id="copyEmailBtn">
+                                    <i class="bi bi-clipboard" aria-hidden="true"></i>
+                                    <span>Copy Email</span>
+                                </button>
+                            </div>
                         </div>
-
-
-                        <div class="data-item">
-
-                            <span class="data-label">
-                                STATUS
-                            </span>
-
-                            <strong class="status">
-
-                                <span></span>
-
-                                AVAILABLE FOR INTERNSHIP
-
-                            </strong>
-
-                        </div>
-
                     </div>
-
                 </div>
 
-            </div>
+                <div class="contact-header-row">
+                    <div>
+                        <span class="section-eyebrow">Contact</span>
+                        <h2 class="section-title mb-2">Let's connect.</h2>
+                        <p class="section-lead mb-0">
+                            Feel free to reach out for internship opportunities, collaborations, or project inquiries.
+                        </p>
+                    </div>
+                </div>
 
+                <div class="row g-4 mt-2">
+                    <div class="col-md-6">
+                        <a href="mailto:jabaacharjee038@gmail.com" class="surface-card contact-card reveal">
+                            <div class="contact-card-icon">
+                                <i class="bi bi-envelope" aria-hidden="true"></i>
+                            </div>
+                            <div class="contact-card-body">
+                                <span class="contact-label">Email</span>
+                                <strong class="contact-value">jabaacharjee038@gmail.com</strong>
+                            </div>
+                            <i class="bi bi-arrow-up-right contact-arrow" aria-hidden="true"></i>
+                        </a>
+                    </div>
+
+                    <div class="col-md-6">
+                        <a href="https://github.com/jaba967" target="_blank" rel="noopener noreferrer" class="surface-card contact-card reveal">
+                            <div class="contact-card-icon">
+                                <i class="bi bi-github" aria-hidden="true"></i>
+                            </div>
+                            <div class="contact-card-body">
+                                <span class="contact-label">GitHub</span>
+                                <strong class="contact-value">github.com/jaba967</strong>
+                            </div>
+                            <i class="bi bi-arrow-up-right contact-arrow" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- =========================================================
+         FOOTER
+    ========================================================= -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-inner">
+                <p class="mb-0">&copy; 2026 Jaba Acharjee. Software Engineering Portfolio.</p>
+                <div class="footer-links">
+                    <a href="#home">Top</a>
+                    <a href="#projects">Projects</a>
+                    <a href="https://github.com/jaba967" target="_blank" rel="noopener noreferrer">GitHub</a>
+                    <a href="mailto:jabaacharjee038@gmail.com">Email</a>
+                </div>
+            </div>
         </div>
-
-    </div>
-
-</section>
-
-
-<!-- =========================================================
-     SKILLS
-========================================================= -->
-
-<section id="skills" class="skills-section">
-
-    <div class="container">
-
-        <div class="section-heading">
-
-            <span class="section-number">
-                02
-            </span>
-
-            <div>
-
-                <span class="section-label">
-                    EQUIPMENT
-                </span>
-
-                <h2>
-                    MY <span>ARSENAL</span>
-                </h2>
-
-            </div>
-
-        </div>
-
-
-        <p class="section-intro">
-
-            Technologies and abilities I use to complete
-            software development missions.
-
-        </p>
-
-
-        <div class="row g-4">
-
-            <!-- FRONTEND -->
-
-            <div class="col-md-4">
-
-                <div class="skill-card">
-
-                    <div class="skill-icon">
-                        <i class="bi bi-code-slash"></i>
-                    </div>
-
-                    <div class="skill-number">
-                        01
-                    </div>
-
-                    <h3>
-                        FRONTEND
-                    </h3>
-
-                    <div class="skill-line"></div>
-
-                    <p>
-                        HTML5, CSS3, JavaScript,
-                        Bootstrap 5
-                    </p>
-
-                    <div class="skill-tags">
-
-                        <span>HTML5</span>
-                        <span>CSS3</span>
-                        <span>JS</span>
-                        <span>Bootstrap</span>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-
-            <!-- PROGRAMMING -->
-
-            <div class="col-md-4">
-
-                <div class="skill-card">
-
-                    <div class="skill-icon">
-                        <i class="bi bi-cpu"></i>
-                    </div>
-
-                    <div class="skill-number">
-                        02
-                    </div>
-
-                    <h3>
-                        PROGRAMMING
-                    </h3>
-
-                    <div class="skill-line"></div>
-
-                    <p>
-                        Java, C, C++, Python
-                    </p>
-
-                    <div class="skill-tags">
-
-                        <span>Java</span>
-                        <span>C</span>
-                        <span>C++</span>
-                        <span>Python</span>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-
-            <!-- DESIGN -->
-
-            <div class="col-md-4">
-
-                <div class="skill-card">
-
-                    <div class="skill-icon">
-                        <i class="bi bi-palette"></i>
-                    </div>
-
-                    <div class="skill-number">
-                        03
-                    </div>
-
-                    <h3>
-                        DESIGN
-                    </h3>
-
-                    <div class="skill-line"></div>
-
-                    <p>
-                        UI/UX Design, Java Swing
-                    </p>
-
-                    <div class="skill-tags">
-
-                        <span>UI/UX</span>
-                        <span>Figma</span>
-                        <span>Java Swing</span>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </div>
-
-
-        <!-- SOFT SKILLS -->
-
-        <div class="ability-section">
-
-            <h3 class="sub-heading">
-                <span>FIELD ABILITIES</span>
-            </h3>
-
-
-            <div class="ability-grid">
-
-                <div class="ability">
-                    <i class="bi bi-chat-square-text"></i>
-                    Communication
-                </div>
-
-                <div class="ability">
-                    <i class="bi bi-people"></i>
-                    Team Work
-                </div>
-
-                <div class="ability">
-                    <i class="bi bi-person-badge"></i>
-                    Leadership
-                </div>
-
-                <div class="ability">
-                    <i class="bi bi-lightbulb"></i>
-                    Problem Solving
-                </div>
-
-                <div class="ability">
-                    <i class="bi bi-stars"></i>
-                    Creativity
-                </div>
-
-                <div class="ability">
-                    <i class="bi bi-clock"></i>
-                    Time Management
-                </div>
-
-            </div>
-
-        </div>
-
-
-        <!-- INTEREST -->
-
-        <div class="interest-section">
-
-            <h3 class="sub-heading">
-                <span>CURRENT OBJECTIVES</span>
-            </h3>
-
-
-            <div class="objective-list">
-
-                <span>
-                    <i class="bi bi-crosshair"></i>
-                    Web Development
-                </span>
-
-                <span>
-                    <i class="bi bi-terminal"></i>
-                    Programming
-                </span>
-
-                <span>
-                    <i class="bi bi-bezier2"></i>
-                    UI/UX Design
-                </span>
-
-                <span>
-                    <i class="bi bi-robot"></i>
-                    Machine Learning
-                </span>
-
-                <span>
-                    <i class="bi bi-puzzle"></i>
-                    Problem Solving
-                </span>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-
-<!-- =========================================================
-     MISSIONS / PROJECTS
-========================================================= -->
-
-<section id="projects" class="missions-section">
-
-    <div class="container">
-
-        <div class="section-heading">
-
-            <span class="section-number">
-                03
-            </span>
-
-            <div>
-
-                <span class="section-label">
-                    EXPEDITIONS
-                </span>
-
-                <h2>
-                    COMPLETED <span>MISSIONS</span>
-                </h2>
-
-            </div>
-
-        </div>
-
-
-        <p class="section-intro">
-
-            Selected projects and systems developed during
-            my journey as a Software Engineering student.
-
-        </p>
-
-
-        <div class="mission-container">
-
-
-            <!-- MISSION 01 -->
-
-            <div class="mission-card">
-
-                <div class="mission-number">
-                    01
-                </div>
-
-
-                <div class="mission-image">
-
-                    <img
-                        src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1000"
-                        alt="Employee Management"
-                    >
-
-                    <div class="mission-overlay">
-
-                        <span>
-                            MISSION COMPLETED
-                        </span>
-
-                    </div>
-
-                </div>
-
-
-                <div class="mission-info">
-
-                    <span class="mission-type">
-                        WEB APPLICATION
-                    </span>
-
-                    <h3>
-                        EMPLOYEE MANAGEMENT
-                    </h3>
-
-                    <p>
-
-                        A smart employee tracking and management
-                        system designed for organizational use.
-
-                    </p>
-
-
-                    <div class="technology-list">
-
-                        <span>PHP</span>
-                        <span>MySQL</span>
-                        <span>HTML</span>
-                        <span>CSS</span>
-
-                    </div>
-
-
-                    <a
-                        href="https://github.com/joba967/Employee-management-simple-CRUD-project"
-                        target="_blank"
-                        class="mission-link"
-                    >
-
-                        VIEW MISSION
-
-                        <i class="bi bi-arrow-up-right"></i>
-
-                    </a>
-
-                </div>
-
-            </div>
-
-
-            <!-- MISSION 02 -->
-
-            <div class="mission-card reverse">
-
-                <div class="mission-number">
-                    02
-                </div>
-
-
-                <div class="mission-image">
-
-                    <img
-                        src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1000"
-                        alt="Ashwash"
-                    >
-
-                    <div class="mission-overlay">
-
-                        <span>
-                            CURRENT MISSION
-                        </span>
-
-                    </div>
-
-                </div>
-
-
-                <div class="mission-info">
-
-                    <span class="mission-type">
-                        MOBILE APPLICATION
-                    </span>
-
-                    <h3>
-                        ASHWASH
-                    </h3>
-
-                    <p>
-
-                        A virtual mental wellness and consultation
-                        platform designed to connect users with
-                        supportive digital experiences.
-
-                    </p>
-
-
-                    <div class="technology-list">
-
-                        <span>Flutter</span>
-                        <span>Django</span>
-                        <span>REST API</span>
-                        <span>Database</span>
-
-                    </div>
-
-
-                    <a
-                        href="https://github.com/joba967/Ashwash"
-                        target="_blank"
-                        class="mission-link"
-                    >
-
-                        VIEW MISSION
-
-                        <i class="bi bi-arrow-up-right"></i>
-
-                    </a>
-
-                </div>
-
-            </div>
-
-
-            <!-- MISSION 03 -->
-
-            <div class="mission-card">
-
-                <div class="mission-number">
-                    03
-                </div>
-
-
-                <div class="mission-image">
-
-                    <img
-                        src="https://images.unsplash.com/photo-1558655146-d09347e92766?auto=format&fit=crop&w=1000"
-                        alt="Logic Circuit Generator"
-                    >
-
-                    <div class="mission-overlay">
-
-                        <span>
-                            MISSION COMPLETED
-                        </span>
-
-                    </div>
-
-                </div>
-
-
-                <div class="mission-info">
-
-                    <span class="mission-type">
-                        SOFTWARE TOOL
-                    </span>
-
-                    <h3>
-                        AUTOMATIC LOGIC CIRCUIT GENERATOR
-                    </h3>
-
-                    <p>
-
-                        A web-based tool for circuit generation
-                        with complex Boolean equation simplification
-                        capabilities.
-
-                    </p>
-
-
-                    <div class="technology-list">
-
-                        <span>Web</span>
-                        <span>Logic Design</span>
-                        <span>Algorithms</span>
-
-                    </div>
-
-
-                    <a
-                        href="https://github.com/joba967/Automstic-Logic-Circuit-generator"
-                        target="_blank"
-                        class="mission-link"
-                    >
-
-                        VIEW MISSION
-
-                        <i class="bi bi-arrow-up-right"></i>
-
-                    </a>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-
-<!-- =========================================================
-     EXPERIENCE / STATUS
-========================================================= -->
-
-<section class="status-section">
-
-    <div class="container">
-
-        <div class="status-box">
-
-            <div class="status-symbol">
-                ⚔
-            </div>
-
-            <div>
-
-                <span class="section-label">
-                    CURRENT STATUS
-                </span>
-
-                <h2>
-                    READY FOR THE NEXT MISSION
-                </h2>
-
-                <p>
-
-                    Currently looking for internship opportunities
-                    where I can learn, contribute and grow as a
-                    software engineer.
-
-                </p>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-
-<!-- =========================================================
-     CONTACT
-========================================================= -->
-
-<section id="contact" class="contact-section">
-
-    <div class="container">
-
-        <div class="section-heading centered">
-
-            <span class="section-number">
-                04
-            </span>
-
-            <div>
-
-                <span class="section-label">
-                    COMMUNICATION CHANNEL
-                </span>
-
-                <h2>
-                    SEND A <span>MESSAGE</span>
-                </h2>
-
-            </div>
-
-        </div>
-
-
-        <p class="contact-intro">
-
-            Have a mission, opportunity or project in mind?
-            Let's connect.
-
-        </p>
-
-
-        <div class="row justify-content-center">
-
-            <div class="col-lg-7">
-
-                <div class="contact-panel">
-
-                    <div class="contact-top">
-
-                        <span>
-                            SCOUT REGIMENT
-                        </span>
-
-                        <span>
-                            COMMUNICATION — ONLINE
-                        </span>
-
-                    </div>
-
-
-                    <a
-                        href="mailto:jobaacharjee5@gmail.com"
-                        class="contact-item"
-                    >
-
-                        <div class="contact-icon">
-                            <i class="bi bi-envelope"></i>
-                        </div>
-
-                        <div>
-
-                            <span>EMAIL</span>
-
-                            <strong>
-                                jobaacharjee5@gmail.com
-                            </strong>
-
-                        </div>
-
-                        <i class="bi bi-arrow-up-right"></i>
-
-                    </a>
-
-
-                    <a
-                        href="https://github.com/jaba967"
-                        target="_blank"
-                        class="contact-item"
-                    >
-
-                        <div class="contact-icon">
-                            <i class="bi bi-github"></i>
-                        </div>
-
-                        <div>
-
-                            <span>GITHUB</span>
-
-                            <strong>
-                                github.com/jaba967
-                            </strong>
-
-                        </div>
-
-                        <i class="bi bi-arrow-up-right"></i>
-
-                    </a>
-
-
-                    <a
-                        href="https://linkedin.com/in/Jaba"
-                        target="_blank"
-                        class="contact-item"
-                    >
-
-                        <div class="contact-icon">
-                            <i class="bi bi-linkedin"></i>
-                        </div>
-
-                        <div>
-
-                            <span>LINKEDIN</span>
-
-                            <strong>
-                                linkedin.com/in/Jaba
-                            </strong>
-
-                        </div>
-
-                        <i class="bi bi-arrow-up-right"></i>
-
-                    </a>
-
-
-                    <div class="contact-seal">
-
-                        <div>
-                            SHINZOU
-                        </div>
-
-                        <span>
-                            WO SASAGEYO
-                        </span>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-
-<!-- =========================================================
-     FOOTER
-========================================================= -->
-
-<footer class="footer">
-
-    <div class="container">
-
-        <div class="footer-line"></div>
-
-        <div class="footer-content">
-
-            <span>
-                © 2026 JABA ACHARJEE
-            </span>
-
-            <span>
-                BUILT WITH CODE & DETERMINATION
-            </span>
-
-            <span>
-                SCOUT REGIMENT
-            </span>
-
-        </div>
-
-    </div>
-
-</footer>
-
-
-<!-- Bootstrap JS -->
-
-<script
-    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js">
-</script>
-
-
-<!-- Custom JS -->
-
-<script>
-
-    /* ==============================================
-       LOADER
-    ============================================== */
-
-    window.addEventListener("load", function () {
-
-        setTimeout(function () {
-
-            document.getElementById("loader").classList.add("hide");
-
-        }, 1000);
-
-    });
-
-
-    /* ==============================================
-       NAVBAR SCROLL
-    ============================================== */
-
-    window.addEventListener("scroll", function () {
-
-        const navbar = document.querySelector(".aot-navbar");
-
-        if (window.scrollY > 80) {
-
-            navbar.classList.add("scrolled");
-
-        } else {
-
-            navbar.classList.remove("scrolled");
-
-        }
-
-    });
-
-
-    /* ==============================================
-       SCROLL REVEAL
-    ============================================== */
-
-    const observer = new IntersectionObserver(
-
-        function (entries) {
-
-            entries.forEach(function (entry) {
-
-                if (entry.isIntersecting) {
-
-                    entry.target.classList.add("show");
-
+    </footer>
+
+    <!-- Local Bootstrap JS -->
+    <script src="bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Interaction Script -->
+    <script>
+        (function () {
+            const navbar = document.querySelector(".site-navbar");
+            const navLinks = document.querySelectorAll(".nav-link");
+            const sections = document.querySelectorAll("section[id]");
+            const navCollapse = document.getElementById("navMenu");
+
+            function handleScroll() {
+                if (window.scrollY > 24) {
+                    navbar.classList.add("scrolled");
+                } else {
+                    navbar.classList.remove("scrolled");
                 }
 
-            });
-
-        },
-
-        {
-            threshold: 0.12
-        }
-
-    );
-
-
-    document
-        .querySelectorAll(
-            ".skill-card, .mission-card, .about-text, .profile-frame, .status-box"
-        )
-        .forEach(function (element) {
-
-            observer.observe(element);
-
-        });
-
-
-    /* ==============================================
-       ACTIVE NAVIGATION
-    ============================================== */
-
-    const sections = document.querySelectorAll("section[id]");
-    const navLinks = document.querySelectorAll(".nav-link");
-
-
-    window.addEventListener("scroll", function () {
-
-        let current = "";
-
-        sections.forEach(function (section) {
-
-            const sectionTop = section.offsetTop - 150;
-
-            if (window.scrollY >= sectionTop) {
-
-                current = section.getAttribute("id");
-
-            }
-
-        });
-
-
-        navLinks.forEach(function (link) {
-
-            link.classList.remove("active");
-
-            if (link.getAttribute("href") === "#" + current) {
-
-                link.classList.add("active");
-
-            }
-
-        });
-
-    });
-
-
-    /* ==============================================
-       SMOOTH SCROLL
-    ============================================== */
-
-    document.querySelectorAll('a[href^="#"]').forEach(function (anchor) {
-
-        anchor.addEventListener("click", function (event) {
-
-            event.preventDefault();
-
-            const target = document.querySelector(
-                this.getAttribute("href")
-            );
-
-            if (target) {
-
-                target.scrollIntoView({
-                    behavior: "smooth"
+                let current = "home";
+                sections.forEach(function (section) {
+                    if (window.scrollY >= section.offsetTop - 140) {
+                        current = section.getAttribute("id");
+                    }
                 });
 
+                navLinks.forEach(function (link) {
+                    link.classList.toggle("active", link.getAttribute("href") === "#" + current);
+                });
             }
 
-        });
+            window.addEventListener("scroll", handleScroll, { passive: true });
+            handleScroll();
 
-    });
+            // Close mobile navbar after clicking a link
+            document.querySelectorAll(".site-navbar .nav-link, .site-navbar .nav-cta").forEach(function (item) {
+                item.addEventListener("click", function () {
+                    if (navCollapse.classList.contains("show")) {
+                        bootstrap.Collapse.getOrCreateInstance(navCollapse).hide();
+                    }
+                });
+            });
 
-</script>
+            // Subtle scroll reveal
+            if ("IntersectionObserver" in window) {
+                const observer = new IntersectionObserver(
+                    function (entries) {
+                        entries.forEach(function (entry) {
+                            if (entry.isIntersecting) {
+                                entry.target.classList.add("is-visible");
+                                observer.unobserve(entry.target);
+                            }
+                        });
+                    },
+                    { threshold: 0.1 }
+                );
 
+                document.querySelectorAll(".reveal").forEach(function (el) {
+                    observer.observe(el);
+                });
+            } else {
+                document.querySelectorAll(".reveal").forEach(function (el) {
+                    el.classList.add("is-visible");
+                });
+            }
+
+            // Copy email convenience button
+            const copyBtn = document.getElementById("copyEmailBtn");
+            if (copyBtn) {
+                copyBtn.addEventListener("click", function () {
+                    const email = "jabaacharjee038@gmail.com";
+                    const label = copyBtn.querySelector("span");
+                    const icon = copyBtn.querySelector("i");
+
+                    function showCopied() {
+                        label.textContent = "Copied!";
+                        icon.className = "bi bi-check2";
+                        setTimeout(function () {
+                            label.textContent = "Copy Email";
+                            icon.className = "bi bi-clipboard";
+                        }, 2000);
+                    }
+
+                    if (navigator.clipboard && navigator.clipboard.writeText) {
+                        navigator.clipboard.writeText(email).then(showCopied).catch(function () {
+                            window.location.href = "mailto:" + email;
+                        });
+                    } else {
+                        window.location.href = "mailto:" + email;
+                    }
+                });
+            }
+        })();
+    </script>
 </body>
 </html>
