@@ -3,11 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
     <meta name="description" content="Jaba Acharjee — Software Engineering Student. Portfolio showcasing web, mobile, and software engineering projects.">
     <title>Jaba Acharjee | Software Engineering Student</title>
 
     <!-- Local Bootstrap 5 -->
-    <link rel="stylesheet" href="bootstrap-5.3.8-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="bootstrap-5.3.8-dist/css/bootstrap.min.css?v=5.3.8">
 
     <!-- Bootstrap Icons -->
     <link
@@ -23,8 +24,8 @@
         rel="stylesheet"
     >
 
-    <!-- Custom CSS -->
-    <link rel="stylesheet" href="style.css">
+    <!-- Cache-busted Custom CSS -->
+    <link rel="stylesheet" href="style.css?v=20261204">
 </head>
 <body>
 
@@ -34,7 +35,7 @@
     <nav class="navbar navbar-expand-lg fixed-top site-navbar" aria-label="Main navigation">
         <div class="container">
             <a class="navbar-brand brand-mark" href="#home">
-                <span class="brand-dot" aria-hidden="true"></span>
+                <span class="brand-badge" aria-hidden="true">JA</span>
                 <span>Jaba Acharjee</span>
             </a>
 
@@ -51,7 +52,7 @@
             </button>
 
             <div class="collapse navbar-collapse" id="navMenu">
-                <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+                <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
                     <li class="nav-item">
                         <a class="nav-link active" href="#home">Home</a>
                     </li>
@@ -83,7 +84,7 @@
         ========================================================= -->
         <section id="home" class="hero-section">
             <div class="container">
-                <div class="row align-items-center g-5">
+                <div class="row align-items-center g-4 g-lg-5">
                     <div class="col-lg-7">
                         <div class="availability-pill">
                             <span class="status-pulse" aria-hidden="true"></span>
@@ -91,7 +92,7 @@
                         </div>
 
                         <h1 class="hero-title">
-                            Hi, I'm <span>Jaba Acharjee</span>.
+                            Hi, I'm <span>Jaba Acharjee</span>
                         </h1>
 
                         <p class="hero-subtitle">
@@ -113,12 +114,12 @@
                             </a>
                         </div>
 
-                        <div class="hero-socials" aria-label="Social links">
-                            <a href="https://github.com/jaba967" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                        <div class="hero-socials" aria-label="Contact links">
+                            <a href="https://github.com/jaba967" target="_blank" rel="noopener noreferrer" class="social-chip">
                                 <i class="bi bi-github" aria-hidden="true"></i>
-                                <span>GitHub</span>
+                                <span>github.com/jaba967</span>
                             </a>
-                            <a href="mailto:jabaacharjee038@gmail.com" aria-label="Email">
+                            <a href="mailto:jabaacharjee038@gmail.com" class="social-chip">
                                 <i class="bi bi-envelope" aria-hidden="true"></i>
                                 <span>jabaacharjee038@gmail.com</span>
                             </a>
@@ -137,7 +138,7 @@
                             <div class="profile-card-meta">
                                 <div>
                                     <span class="meta-kicker">Focus Areas</span>
-                                    <p class="meta-value">Web, Mobile &amp; Problem Solving</p>
+                                    <p class="meta-value">Web, Mobile &amp; UI/UX</p>
                                 </div>
                                 <span class="meta-badge">SE Student</span>
                             </div>
@@ -158,9 +159,12 @@
                 </div>
 
                 <div class="row g-4 align-items-stretch">
-                    <div class="col-lg-7">
-                        <div class="surface-card h-100">
-                            <h3 class="card-heading">Background &amp; Mindset</h3>
+                    <div class="col-lg-7 d-flex">
+                        <div class="surface-card w-100">
+                            <div class="card-title-row">
+                                <span class="card-mini-icon"><i class="bi bi-person-lines-fill" aria-hidden="true"></i></span>
+                                <h3 class="card-heading mb-0">Background &amp; Mindset</h3>
+                            </div>
                             <p class="body-copy">
                                 I am a Software Engineering student passionate about software development,
                                 problem solving, and creating practical solutions through technology.
@@ -174,32 +178,33 @@
                         </div>
                     </div>
 
-                    <div class="col-lg-5">
-                        <div class="surface-card h-100 d-flex flex-column justify-content-between">
-                            <div>
-                                <h3 class="card-heading">Quick Profile</h3>
-                                <dl class="profile-facts">
-                                    <div class="fact-row">
-                                        <dt>Role</dt>
-                                        <dd>Software Engineering Student</dd>
-                                    </div>
-                                    <div class="fact-row">
-                                        <dt>Specialization</dt>
-                                        <dd>Software &amp; Web Development</dd>
-                                    </div>
-                                    <div class="fact-row">
-                                        <dt>Current Goal</dt>
-                                        <dd>Software Engineering Internship</dd>
-                                    </div>
-                                    <div class="fact-row">
-                                        <dt>Status</dt>
-                                        <dd class="status-text">
-                                            <span class="status-pulse" aria-hidden="true"></span>
-                                            Available for Opportunities
-                                        </dd>
-                                    </div>
-                                </dl>
+                    <div class="col-lg-5 d-flex">
+                        <div class="surface-card w-100">
+                            <div class="card-title-row">
+                                <span class="card-mini-icon"><i class="bi bi-card-checklist" aria-hidden="true"></i></span>
+                                <h3 class="card-heading mb-0">Quick Profile</h3>
                             </div>
+                            <dl class="profile-facts">
+                                <div class="fact-row">
+                                    <dt>Role</dt>
+                                    <dd>Software Engineering Student</dd>
+                                </div>
+                                <div class="fact-row">
+                                    <dt>Specialization</dt>
+                                    <dd>Software &amp; Web Development</dd>
+                                </div>
+                                <div class="fact-row">
+                                    <dt>Current Goal</dt>
+                                    <dd>Software Engineering Internship</dd>
+                                </div>
+                                <div class="fact-row">
+                                    <dt>Status</dt>
+                                    <dd class="status-text">
+                                        <span class="status-pulse" aria-hidden="true"></span>
+                                        Available for Opportunities
+                                    </dd>
+                                </div>
+                            </dl>
                         </div>
                     </div>
                 </div>
@@ -220,8 +225,8 @@
                 </div>
 
                 <div class="row g-4">
-                    <div class="col-md-4">
-                        <div class="surface-card skill-card reveal">
+                    <div class="col-md-4 d-flex">
+                        <div class="surface-card skill-card w-100 reveal">
                             <div class="skill-icon-box">
                                 <i class="bi bi-code-slash" aria-hidden="true"></i>
                             </div>
@@ -229,7 +234,7 @@
                             <p class="skill-desc">
                                 Building responsive, accessible interfaces with clean semantic markup and modern layouts.
                             </p>
-                            <div class="tag-list">
+                            <div class="tag-list mt-auto">
                                 <span class="tech-tag">HTML5</span>
                                 <span class="tech-tag">CSS3</span>
                                 <span class="tech-tag">JavaScript</span>
@@ -238,8 +243,8 @@
                         </div>
                     </div>
 
-                    <div class="col-md-4">
-                        <div class="surface-card skill-card reveal">
+                    <div class="col-md-4 d-flex">
+                        <div class="surface-card skill-card w-100 reveal">
                             <div class="skill-icon-box">
                                 <i class="bi bi-cpu" aria-hidden="true"></i>
                             </div>
@@ -247,7 +252,7 @@
                             <p class="skill-desc">
                                 Applying data structures, object-oriented principles, and algorithmic problem solving.
                             </p>
-                            <div class="tag-list">
+                            <div class="tag-list mt-auto">
                                 <span class="tech-tag">Java</span>
                                 <span class="tech-tag">C</span>
                                 <span class="tech-tag">C++</span>
@@ -256,8 +261,8 @@
                         </div>
                     </div>
 
-                    <div class="col-md-4">
-                        <div class="surface-card skill-card reveal">
+                    <div class="col-md-4 d-flex">
+                        <div class="surface-card skill-card w-100 reveal">
                             <div class="skill-icon-box">
                                 <i class="bi bi-layers" aria-hidden="true"></i>
                             </div>
@@ -265,7 +270,7 @@
                             <p class="skill-desc">
                                 Designing thoughtful user flows, wireframes, and interactive desktop interfaces.
                             </p>
-                            <div class="tag-list">
+                            <div class="tag-list mt-auto">
                                 <span class="tech-tag">UI/UX Design</span>
                                 <span class="tech-tag">Figma</span>
                                 <span class="tech-tag">Java Swing</span>
@@ -275,8 +280,8 @@
                 </div>
 
                 <div class="row g-4 mt-1">
-                    <div class="col-lg-6">
-                        <div class="surface-card compact-card reveal">
+                    <div class="col-lg-6 d-flex">
+                        <div class="surface-card compact-card w-100 reveal">
                             <h3 class="compact-heading">Core Strengths</h3>
                             <div class="pill-grid">
                                 <span class="soft-pill"><i class="bi bi-chat-square-text" aria-hidden="true"></i> Communication</span>
@@ -289,8 +294,8 @@
                         </div>
                     </div>
 
-                    <div class="col-lg-6">
-                        <div class="surface-card compact-card reveal">
+                    <div class="col-lg-6 d-flex">
+                        <div class="surface-card compact-card w-100 reveal">
                             <h3 class="compact-heading">Areas of Interest</h3>
                             <div class="pill-grid">
                                 <span class="soft-pill"><i class="bi bi-globe" aria-hidden="true"></i> Web Development</span>
@@ -320,10 +325,13 @@
 
                 <div class="row g-4">
                     <!-- PROJECT 01 -->
-                    <div class="col-lg-4">
-                        <article class="surface-card project-card reveal">
+                    <div class="col-lg-4 d-flex">
+                        <article class="surface-card project-card w-100 reveal">
                             <div class="project-top">
-                                <span class="project-category">Web Application</span>
+                                <span class="project-category">
+                                    <i class="bi bi-window-sidebar" aria-hidden="true"></i>
+                                    Web App
+                                </span>
                                 <span class="project-status status-done">Completed</span>
                             </div>
 
@@ -334,7 +342,7 @@
                                 staff records and streamline administrative workflows.
                             </p>
 
-                            <div class="project-footer">
+                            <div class="project-footer mt-auto">
                                 <div class="tag-list">
                                     <span class="tech-tag">PHP</span>
                                     <span class="tech-tag">MySQL</span>
@@ -348,6 +356,7 @@
                                     rel="noopener noreferrer"
                                     class="project-link"
                                 >
+                                    <i class="bi bi-github" aria-hidden="true"></i>
                                     <span>View on GitHub</span>
                                     <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
                                 </a>
@@ -356,10 +365,13 @@
                     </div>
 
                     <!-- PROJECT 02 -->
-                    <div class="col-lg-4">
-                        <article class="surface-card project-card reveal">
+                    <div class="col-lg-4 d-flex">
+                        <article class="surface-card project-card w-100 reveal">
                             <div class="project-top">
-                                <span class="project-category">Mobile Application</span>
+                                <span class="project-category">
+                                    <i class="bi bi-phone" aria-hidden="true"></i>
+                                    Mobile App
+                                </span>
                                 <span class="project-status status-active">In Progress</span>
                             </div>
 
@@ -370,7 +382,7 @@
                                 users with supportive, accessible digital healthcare experiences.
                             </p>
 
-                            <div class="project-footer">
+                            <div class="project-footer mt-auto">
                                 <div class="tag-list">
                                     <span class="tech-tag">Flutter</span>
                                     <span class="tech-tag">Django</span>
@@ -384,6 +396,7 @@
                                     rel="noopener noreferrer"
                                     class="project-link"
                                 >
+                                    <i class="bi bi-github" aria-hidden="true"></i>
                                     <span>View on GitHub</span>
                                     <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
                                 </a>
@@ -392,10 +405,13 @@
                     </div>
 
                     <!-- PROJECT 03 -->
-                    <div class="col-lg-4">
-                        <article class="surface-card project-card reveal">
+                    <div class="col-lg-4 d-flex">
+                        <article class="surface-card project-card w-100 reveal">
                             <div class="project-top">
-                                <span class="project-category">Software Tool</span>
+                                <span class="project-category">
+                                    <i class="bi bi-diagram-3" aria-hidden="true"></i>
+                                    Software Tool
+                                </span>
                                 <span class="project-status status-done">Completed</span>
                             </div>
 
@@ -406,7 +422,7 @@
                                 Boolean equation simplification capabilities.
                             </p>
 
-                            <div class="project-footer">
+                            <div class="project-footer mt-auto">
                                 <div class="tag-list">
                                     <span class="tech-tag">Web</span>
                                     <span class="tech-tag">Logic Design</span>
@@ -419,6 +435,7 @@
                                     rel="noopener noreferrer"
                                     class="project-link"
                                 >
+                                    <i class="bi bi-github" aria-hidden="true"></i>
                                     <span>View on GitHub</span>
                                     <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
                                 </a>
@@ -470,8 +487,8 @@
                 </div>
 
                 <div class="row g-4 mt-2">
-                    <div class="col-md-6">
-                        <a href="mailto:jabaacharjee038@gmail.com" class="surface-card contact-card reveal">
+                    <div class="col-md-6 d-flex">
+                        <a href="mailto:jabaacharjee038@gmail.com" class="surface-card contact-card w-100 reveal">
                             <div class="contact-card-icon">
                                 <i class="bi bi-envelope" aria-hidden="true"></i>
                             </div>
@@ -483,8 +500,8 @@
                         </a>
                     </div>
 
-                    <div class="col-md-6">
-                        <a href="https://github.com/jaba967" target="_blank" rel="noopener noreferrer" class="surface-card contact-card reveal">
+                    <div class="col-md-6 d-flex">
+                        <a href="https://github.com/jaba967" target="_blank" rel="noopener noreferrer" class="surface-card contact-card w-100 reveal">
                             <div class="contact-card-icon">
                                 <i class="bi bi-github" aria-hidden="true"></i>
                             </div>
@@ -518,7 +535,7 @@
     </footer>
 
     <!-- Local Bootstrap JS -->
-    <script src="bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+    <script src="bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js?v=5.3.8"></script>
 
     <!-- Interaction Script -->
     <script>
@@ -570,7 +587,7 @@
                             }
                         });
                     },
-                    { threshold: 0.1 }
+                    { threshold: 0.08 }
                 );
 
                 document.querySelectorAll(".reveal").forEach(function (el) {
